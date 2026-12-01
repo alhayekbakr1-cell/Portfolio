@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T23:41:01.778Z",
+  "generatedAt": "2026-12-01T01:36:53.331Z",
   "summary": "Latest global AI updates from 4 source groups, refreshed automatically by GitHub Actions.",
   "sources": [
     {
@@ -45,6 +45,177 @@
   ],
   "items": [
     {
+      "id": "openai-news-https-openai-com-business-customer-stories-netomi-2026",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "source": "OpenAI News",
+      "category": "Frontier labs",
+      "date": "2026-11-30",
+      "link": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    {
+      "id": "openai-news-https-openai-com-index-people-must-remain-in-control-of-the-future",
+      "title": "People must remain in control of the future",
+      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "source": "OpenAI News",
+      "category": "Frontier labs",
+      "date": "2026-11-30",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
+    {
+      "id": "openai-news-https-openai-com-business-customer-stories-smart-biz-it-dots",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "source": "OpenAI News",
+      "category": "Frontier labs",
+      "date": "2026-11-30",
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in",
+      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+      "description": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to",
+      "source": "The Decoder",
+      "category": "Industry",
+      "date": "2026-11-30",
+      "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanit",
+      "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+      "description": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence",
+      "source": "The Decoder",
+      "category": "Industry",
+      "date": "2026-11-30",
+      "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/"
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withs",
+      "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+      "description": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic ",
+      "source": "The Decoder",
+      "category": "Industry",
+      "date": "2026-11-30",
+      "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei",
+      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+      "description": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to blo",
+      "source": "The Decoder",
+      "category": "Industry",
+      "date": "2026-11-30",
+      "link": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detecto",
+      "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+      "description": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion. Instead, the panel ex",
+      "source": "The Decoder",
+      "category": "Industry",
+      "date": "2026-11-30",
+      "link": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/"
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-d",
+      "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+      "description": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations. The article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder .",
+      "source": "The Decoder",
+      "category": "Industry",
+      "date": "2026-11-30",
+      "link": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/"
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-i",
+      "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+      "description": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google. The article Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027 appeared first on The Decoder .",
+      "source": "The Decoder",
+      "category": "Industry",
+      "date": "2026-11-30",
+      "link": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous-",
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "description": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers sh",
+      "source": "The Decoder",
+      "category": "Industry",
+      "date": "2026-11-29",
+      "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development-",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "description": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards",
+      "source": "The Decoder",
+      "category": "Industry",
+      "date": "2026-11-29",
+      "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows-",
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "description": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The art",
+      "source": "The Decoder",
+      "category": "Industry",
+      "date": "2026-11-29",
+      "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+    },
+    {
+      "id": "openai-news-https-openai-com-index-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "source": "OpenAI News",
+      "category": "Frontier labs",
+      "date": "2026-11-24",
+      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    },
+    {
+      "id": "openai-news-https-openai-com-index-searching-for-distant-planets-with-astra",
+      "title": "Searching for distant planets with Astra",
+      "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "source": "OpenAI News",
+      "category": "Frontier labs",
+      "date": "2026-11-24",
+      "link": "https://openai.com/index/searching-for-distant-planets-with-astra"
+    },
+    {
+      "id": "openai-news-https-openai-com-business-customer-stories-intentful-dots",
+      "title": "How Intentful uses dots to make more time for growth",
+      "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "source": "OpenAI News",
+      "category": "Frontier labs",
+      "date": "2026-11-24",
+      "link": "https://openai.com/business/customer-stories/intentful-dots"
+    },
+    {
+      "id": "openai-news-https-openai-com-business-customer-stories-clay-plugins-openai",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "source": "OpenAI News",
+      "category": "Frontier labs",
+      "date": "2026-11-24",
+      "link": "https://openai.com/business/customer-stories/clay-plugins-openai"
+    },
+    {
+      "id": "openai-news-https-openai-com-business-customer-stories-ifood",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "description": "",
+      "source": "OpenAI News",
+      "category": "Frontier labs",
+      "date": "2026-11-24",
+      "link": "https://openai.com/business/customer-stories/ifood"
+    },
+    {
+      "id": "google-deepmind-blog-https-deepmind-google-blog-interpreting-mass-spectra-with-google-antigravity-",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "description": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "source": "Google DeepMind Blog",
+      "category": "Frontier labs",
+      "date": "2026-11-24",
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+    },
+    {
       "id": "openai-news-https-openai-com-index-introducing-shirudo",
       "title": "OpenAI and Cisco introduce Shirudo",
       "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
@@ -81,87 +252,6 @@
       "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
     },
     {
-      "id": "the-decoder-https-the-decoder-com-openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-mo",
-      "title": "OpenAI updates ChatGPT to handle complex everyday questions, web searches, and images more reliably",
-      "description": "OpenAI is making GPT-6.2 Sol the new default model in ChatGPT's chat tab, rolling it out worldwide. In internal tests, image understanding jumped from 47.4 to 71.7 percent, and the model now handles difficult instructions correctly 78.1 percent of the time. It",
-      "source": "The Decoder",
-      "category": "Industry",
-      "date": "2026-11-23",
-      "link": "https://the-decoder.com/openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-more-reliably/"
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-anthropics-appetite-for-compute-is-pushing-xai-toward-a-rent-over-build-strategy-",
-      "title": "Anthropic&#039;s appetite for compute is pushing xAI toward a rent-over-build strategy",
-      "description": "Since May, SpaceXSI has been renting compute to competitors like Anthropic and Google while scaling back its own AI projects. Anthropic pays about $3.1 billion a month, Google $800 million, the New York Times reports. After its June IPO, SpaceXSI disbanded the",
-      "source": "The Decoder",
-      "category": "Industry",
-      "date": "2026-11-23",
-      "link": "https://the-decoder.com/anthropics-appetite-for-compute-is-pushing-xai-toward-a-rent-over-build-strategy/"
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-",
-      "title": "OpenAI warns that upcoming AI systems could outpace safety checks and urges rivals to agree on shared limits",
-      "description": "OpenAI chief scientist Jakub Pachocki has released internal perplexity scores for the entire GPT series for the first time, up to an unreleased model beyond the current generation. The metric shows that core capabilities emerge at surprisingly precise threshol",
-      "source": "The Decoder",
-      "category": "Industry",
-      "date": "2026-11-23",
-      "link": "https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/"
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-z-ai-follows-openai-into-loop-transformer-territory-with-its-new-750b-flagship-model-",
-      "title": "Z.ai follows OpenAI into loop transformer territory with its new 750B flagship model",
-      "description": "Z.ai is moving its flagship GLM-5.4 model to a loop architecture in which 28 layers run twice, which the company says lets the 750-billion-parameter model match models with 2 to 3 trillion parameters. Benchmark scores are only available for a smaller 30B test ",
-      "source": "The Decoder",
-      "category": "Industry",
-      "date": "2026-11-23",
-      "link": "https://the-decoder.com/z-ai-follows-openai-into-loop-transformer-territory-with-its-new-750b-flagship-model/"
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-chinese-military-fears-ai-could-let-the-us-find-and-destroy-its-nuclear-missiles-",
-      "title": "Chinese military fears AI could let the US find and destroy its nuclear missiles",
-      "description": "Chinese military researchers fear that AI advances could give the US an edge in the nuclear balance of power. The article Chinese military fears AI could let the US find and destroy its nuclear missiles appeared first on The Decoder .",
-      "source": "The Decoder",
-      "category": "Industry",
-      "date": "2026-11-23",
-      "link": "https://the-decoder.com/chinese-military-fears-ai-could-let-the-us-find-and-destroy-its-nuclear-missiles/"
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-nvidia-tried-life-without-jensen-huang-and-it-lasted-about-two-weeks-",
-      "title": "Nvidia tried life without Jensen Huang and it lasted about two weeks",
-      "description": "Nvidia's board of directors has reinstated Jensen Huang as president, CEO, and board member, effective immediately. The article Nvidia tried life without Jensen Huang and it lasted about two weeks appeared first on The Decoder .",
-      "source": "The Decoder",
-      "category": "Industry",
-      "date": "2026-11-23",
-      "link": "https://the-decoder.com/nvidia-tried-life-without-jensen-huang-and-it-lasted-about-two-weeks/"
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-metas-alexandr-wang-warns-the-ai-industry-isnt-ready-for-whats-coming-after-riemann-br",
-      "title": "Meta&#039;s Alexandr Wang warns the AI industry isn&#039;t ready for what&#039;s coming after Riemann breakthrough",
-      "description": "Meta's Chief AI Officer Alexandr Wang sees the recent AI-assisted proof sketch of the Riemann Hypothesis as a clear sign that superintelligence is right around the corner. The article Meta&#039;s Alexandr Wang warns the AI industry isn&#039;t ready for what&#0",
-      "source": "The Decoder",
-      "category": "Industry",
-      "date": "2026-11-23",
-      "link": "https://the-decoder.com/metas-alexandr-wang-warns-the-ai-industry-isnt-ready-for-whats-coming-after-riemann-breakthrough/"
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-us-spies-tracked-nvidia-scandal-figures-ties-to-chinese-intelligence-for-over-a-year-",
-      "title": "US spies tracked Nvidia scandal figure&#039;s ties to Chinese intelligence for over a year",
-      "description": "US intelligence agencies tracked contacts between Alice Huang and China's Ministry of State Security for over a year, the New York Times reports. The surveillance ran parallel to her secret affair with then-Nvidia CEO Jensen Huang. Federal investigators are no",
-      "source": "The Decoder",
-      "category": "Industry",
-      "date": "2026-11-23",
-      "link": "https://the-decoder.com/us-spies-tracked-nvidia-scandal-figures-ties-to-chinese-intelligence-for-over-a-year/"
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-gpt-6-2-astra-solved-a-math-theorem-no-other-ai-could-crack-then-invented-its-own-proo",
-      "title": "GPT-6.2 Astra solved a math theorem no other AI could crack, then invented its own proof strategy",
-      "description": "OpenAI's GPT-6.2 Astra independently produced a machine-verifiable Lean proof of Smoktunowicz's gap theorem, the first of its kind according to Vals AI. The model chose its own approach because key foundations were missing from Mathlib. On Autoform-Hard, Astra",
-      "source": "The Decoder",
-      "category": "Industry",
-      "date": "2026-11-23",
-      "link": "https://the-decoder.com/gpt-6-2-astra-solved-a-math-theorem-no-other-ai-could-crack-then-invented-its-own-proof-strategy/"
-    },
-    {
       "id": "openai-news-https-openai-com-index-perplexity-and-intelligence",
       "title": "Perplexity and Intelligence",
       "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
@@ -169,15 +259,6 @@
       "category": "Frontier labs",
       "date": "2026-11-22",
       "link": "https://openai.com/index/perplexity-and-intelligence"
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simu",
-      "title": "AI coding agents ace isolated tests but complete fewer than one in ten tasks in a simulated workplace",
-      "description": "A new real-world test puts AI coding agents in a simulated developer job with colleagues, project boards, and incomplete handoffs, where they have to keep developing software on their own and reliably close open tickets in a messy daily workflow. Even Opus 5.5",
-      "source": "The Decoder",
-      "category": "Industry",
-      "date": "2026-11-22",
-      "link": "https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/"
     },
     {
       "id": "openai-news-https-openai-com-index-combatting-adversarial-distillation",
@@ -216,33 +297,6 @@
       "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
     },
     {
-      "id": "openai-news-https-openai-com-business-learn-pr-scans-demo",
-      "title": "See PR scans in action",
-      "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "source": "OpenAI News",
-      "category": "Frontier labs",
-      "date": "2026-11-19",
-      "link": "https://openai.com/business/learn/pr-scans-demo"
-    },
-    {
-      "id": "openai-news-https-openai-com-business-learn-daybreak-blue-onboarding-demo",
-      "title": "Get started with Daybreak Blue",
-      "description": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "source": "OpenAI News",
-      "category": "Frontier labs",
-      "date": "2026-11-19",
-      "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
-    },
-    {
-      "id": "openai-news-https-openai-com-business-learn-codex-security-plugin-demo",
-      "title": "Explore the Codex Security Plugin",
-      "description": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "source": "OpenAI News",
-      "category": "Frontier labs",
-      "date": "2026-11-19",
-      "link": "https://openai.com/business/learn/codex-security-plugin-demo"
-    },
-    {
       "id": "openai-news-https-openai-com-business-learn-deploying-daybreak-red",
       "title": "Deploying Daybreak Red",
       "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
@@ -252,67 +306,13 @@
       "link": "https://openai.com/business/learn/deploying-daybreak-red"
     },
     {
-      "id": "openai-news-https-openai-com-index-the-silent-consensus",
-      "title": "The Silent Consensus",
-      "description": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
+      "id": "openai-news-https-openai-com-business-learn-pr-scans-demo",
+      "title": "See PR scans in action",
+      "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
       "source": "OpenAI News",
       "category": "Frontier labs",
-      "date": "2026-11-18",
-      "link": "https://openai.com/index/the-silent-consensus"
-    },
-    {
-      "id": "openai-news-https-openai-com-index-research-acceleration-jagged-frontier",
-      "title": "Research acceleration: The jagged frontier",
-      "description": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-      "source": "OpenAI News",
-      "category": "Frontier labs",
-      "date": "2026-11-18",
-      "link": "https://openai.com/index/research-acceleration-jagged-frontier"
-    },
-    {
-      "id": "openai-news-https-openai-com-business-customer-stories-sumitomo-life",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "description": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "source": "OpenAI News",
-      "category": "Frontier labs",
-      "date": "2026-11-18",
-      "link": "https://openai.com/business/customer-stories/sumitomo-life"
-    },
-    {
-      "id": "openai-news-https-openai-com-index-inside-the-codex-sandbox",
-      "title": "Inside the Codex sandbox",
-      "description": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-      "source": "OpenAI News",
-      "category": "Frontier labs",
-      "date": "2026-11-18",
-      "link": "https://openai.com/index/inside-the-codex-sandbox"
-    },
-    {
-      "id": "openai-news-https-openai-com-index-managing-frontier-ai-risk",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "description": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-      "source": "OpenAI News",
-      "category": "Frontier labs",
-      "date": "2026-11-18",
-      "link": "https://openai.com/index/managing-frontier-ai-risk"
-    },
-    {
-      "id": "openai-news-https-openai-com-index-le-groupe-figaro-and-openai-announce-partnership",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-      "source": "OpenAI News",
-      "category": "Frontier labs",
-      "date": "2026-11-18",
-      "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership"
-    },
-    {
-      "id": "openai-news-https-openai-com-index-advancing-chip-design-with-our-models",
-      "title": "Advancing chip design with OpenAI models",
-      "description": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-      "source": "OpenAI News",
-      "category": "Frontier labs",
-      "date": "2026-11-18",
-      "link": "https://openai.com/index/advancing-chip-design-with-our-models"
+      "date": "2026-11-19",
+      "link": "https://openai.com/business/learn/pr-scans-demo"
     }
   ]
 }
